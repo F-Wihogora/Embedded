@@ -2,6 +2,8 @@ import serial
 import matplotlib.pyplot as plt
 from collections import deque
 
+import utils.transport
+import utils.session
 PORT = 'COM6'  # change if needed
 BAUD = 115200
 WINDOW = 200
